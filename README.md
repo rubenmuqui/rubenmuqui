@@ -34,4 +34,4 @@ Python, Java, TypeScript, C#, SQL · FastAPI, Spring Boot, Node.js · PostgreSQL
 
 ### Reach me
 
-[munozquirosruben@gmail.com](mailto:munozquirosruben@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruben-munoz-quiros/) · [Portfolio](https://rubenmuqui.github.io/rubenmuqui-portolio/) · Valencia, Spain
+[munozquirosruben@gmail.com](mailto:munozquirosruben@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruben-munoz-quiros/) · Valencia, Spain

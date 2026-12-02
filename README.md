@@ -8,8 +8,6 @@ Final-year Computer Engineering student at UPV (Valencia), on the Software Engin
 
 ### Now
 
-**TFG** — Auditing hiring systems without access to the model: synthetic counterfactual profiles, fairness metrics and a reproducible report. In definition with my tutor.
-
 **[Booost](https://github.com/Ballenarcas/12.05-booost)** — Fitness and nutrition app. React 19 and TypeScript on the front, FastAPI and Supabase behind. Team of three.
 
 **[optiquery-linter](https://github.com/rubenmuqui/optiquery-linter)** — Static analysis for TypeScript that flags slow or dangerous database code (N+1, unbounded `findMany`, `SELECT *`, `UPDATE` without `WHERE`) before it reaches review. Parses with ts-morph and node-sql-parser; never connects to a database. On [npm](https://www.npmjs.com/package/optiquery-linter).

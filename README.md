@@ -1,45 +1,37 @@
-# Hi, I'm Rubén! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="Rubén Muñoz Quirós, Computer Engineering at UPV, Valencia">
+</picture>
 
-### 🎓 Computer Engineering Student & Software Engineer Enthusiast
+Final-year Computer Engineering student at UPV (Valencia), on the Software Engineering track. Most of what I know comes from building things that run: a startup product with two classmates, a linter published on npm, a server in my flat that keeps three services alive.
 
-I am a Computer Engineering student in my final year. I am deeply passionate about **Software Architecture**, clean code, and building scalable **Full-Stack applications**. I love bridging academic theory with solid, real-world development practices.
+### Now
 
-- 🔭 **Current Focus:** Deepening my knowledge in software design patterns and architectural styles.
-- 🌱 **Learning & Improving:** Always exploring new frameworks and DevOps practices to complete the full-stack lifecycle.
-- 💬 **Ask me about:** Web development, object-oriented programming, or why clean architecture matters!
+**TFG** — Auditing hiring systems without access to the model: synthetic counterfactual profiles, fairness metrics and a reproducible report. In definition with my tutor.
 
----
+**[Booost](https://github.com/Ballenarcas/12.05-booost)** — Fitness and nutrition app. React 19 and TypeScript on the front, FastAPI and Supabase behind. Team of three.
 
-### 🛠️ Tech Stack & Tools
+**[optiquery-linter](https://github.com/rubenmuqui/optiquery-linter)** — Static analysis for TypeScript that flags slow or dangerous database code (N+1, unbounded `findMany`, `SELECT *`, `UPDATE` without `WHERE`) before it reaches review. Parses with ts-morph and node-sql-parser; never connects to a database. On [npm](https://www.npmjs.com/package/optiquery-linter).
 
-With a strong academic foundation, I have hands-on experience working with languages, frameworks, and tools tailored for robust software development:
+### Selected work
 
-* **Languages:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-* **Frontend & UI:** ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-* **Backend & Runtimes:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-* **Databases:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-* **DevOps & Tools:** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+| Project | What it does | Stack |
+|---|---|---|
+| [Votify](https://github.com/Rikyola7w7/Votify_Microslop_-M11.05-) | Contest voting with categories, jury and live ranking. Team project | Java, Spring Boot, Vaadin, PostgreSQL |
+| [MercadITo](https://github.com/Ballenarcas/MercadonaIT-Aceituna) | From shopping receipt to recipe in twelve hours. Mercadona IT hackathon | FastAPI, React, TypeScript |
+| [vintedBot](https://github.com/rubenmuqui/vintedBot) | Watches Vinted searches and pings Telegram. Honest warning: Vinted's defences block part of it, and the README says so | Python, Telegram |
 
----
+### How I work
 
-### 📊 GitHub Trophies
+- I read the code before writing any. Most of the cost of a query, or a bug, is visible before running anything.
+- Tests come before the fix when the bug is reproducible, and after when I still do not understand it.
+- Decisions get written down with the reason, in the repo. In six months I will not remember why the pattern was there.
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophies">
-    <img src="https://github-profile-trophies.vercel.app/?username=rubenmuqui&theme=onedark&column=4" alt="Ruben's Trophies" />
-  </a>
-</p>
+### Tools
 
----
+Python, Java, TypeScript, C#, SQL · FastAPI, Spring Boot, Node.js · PostgreSQL, Supabase, Prisma, JPA · Linux, Docker, GitHub Actions · pytest, JUnit, Vitest
 
-### 📫 Connect with me
+### Reach me
 
-Let's talk about software engineering, architecture, or potential opportunities!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rub%C3%A9n-mu%C3%B1oz-quir%C3%B3s-a5b9a7396/)
-
----
-
-### 💬 Random Dev Quote
-
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula)
+[munozquirosruben@gmail.com](mailto:munozquirosruben@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ruben-munoz-quiros/) · [Portfolio](https://rubenmuqui.github.io/rubenmuqui-portolio/) · Valencia, Spain

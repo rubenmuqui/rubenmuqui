@@ -17,7 +17,7 @@ Final-year Computer Engineering student at UPV (Valencia), on the Software Engin
 | Project | What it does | Stack |
 |---|---|---|
 | [BiciCampus](https://github.com/Fog-coder/bicicampus-hackathon) | Campus bike and scooter sharing, built through an agent system: agent roles and contracts, human gates, one OpenSpec change per user story, cost budgeted by a hook. **2nd of 8 teams** at the NTT DATA x UPV hackathon. Cost was kept down on purpose: a small model where the task is bounded, specs closed before code, a hook that stops the spend. It came out at $1.40 per story | TypeScript, OpenSpec, Claude Code |
-| [Votify](https://github.com/Rikyola7w7/Votify_Microslop_-M11.05-) | Contest voting with categories, jury and live ranking. Team project | Java, Spring Boot, Vaadin, PostgreSQL |
+| [Votify](https://github.com/Rikyola7w7/Votify_Microslop_-M11.05-) | Contest voting with categories, jury and live ranking. Course project | Java, Spring Boot, Vaadin, PostgreSQL |
 | [MercadITo](https://github.com/Ballenarcas/MercadonaIT-Aceituna) | From shopping receipt to recipe in twelve hours. Mercadona IT hackathon | FastAPI, React, TypeScript |
 | [vintedBot](https://github.com/rubenmuqui/vintedBot) | Watches Vinted searches and pings Telegram. Honest warning: Vinted's defences block part of it, and the README says so | Python, Telegram |
 
